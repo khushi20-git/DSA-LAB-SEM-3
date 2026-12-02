@@ -1,8 +1,7 @@
-// 1-7. Array Operations.
 
 #include <iostream>
 using namespace std;
-#define MAX 50
+#define MAX 100
 class Array
 {
 private:
@@ -125,13 +124,11 @@ void Array::binarySearch()
     int f = 0;
     int t;
 
-    // Copy original array into temporary array
     for(int i = 0; i < size; i++)
     {
         temp[i] = a[i];
     }
 
-    // Sort temporary array
     for(int i = 0; i < size - 1; i++)
     {
         for(int j = 0; j < size - 1 - i; j++)
